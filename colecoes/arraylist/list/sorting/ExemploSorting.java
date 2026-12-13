@@ -19,5 +19,13 @@ public class ExemploSorting {
 
         contas.sort(Comparator.reverseOrder());
         System.out.println("Ordem reversa: " + contas);
+
+        List<String> codigos = new ArrayList<>();
+        codigos.add("10 - Conta");
+        codigos.add("2 - Conta");
+        codigos.add("1 - Conta");
+
+        Collections.sort(codigos);
+        System.out.println("Ordenacao de String: " + codigos);
     }
 }
