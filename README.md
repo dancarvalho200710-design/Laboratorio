@@ -1,4 +1,2 @@
 # Laboratório
-Primeiro repositorio do curso de Git e Github
-
-Essa linha eu adicionei diretamente no site! Muito massa! 
+Base de experimentação em Java para validar estruturas de dados, coleções, I/O e refatorações antes de promover para projetos.
